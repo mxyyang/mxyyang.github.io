@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Your Name: projects, experience, and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">YN<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/resume.pdf" class="btn btn-small" target="_blank">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">// Mechanical Engineer</p>
+        <h1>Hi, I'm <span class="accent">Your Name</span>.<br>I design and build things that work.</h1>
+        <p class="lead">
+          One or two sentences about what you focus on. For example: thermal systems,
+          embedded hardware, and turning prototypes into reliable products.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn">See my work</a>
+          <a href="#contact" class="btn btn-outline">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-grid">
+
+          <!-- Copy this <article> block for each project -->
+          <article class="project-card">
+            <img src="assets/images/project1.jpg" alt="Photo of Project One" loading="lazy">
+            <div class="project-body">
+              <h3>Project One</h3>
+              <p>Short summary of the problem and your result, with a number if possible
+                 (e.g., "cut part weight 22%").</p>
+              <ul class="tags">
+                <li>SolidWorks</li><li>FEA</li><li>3D Printing</li>
+              </ul>
+              <a href="projects/project-template.html" class="link">Read case study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/images/project2.jpg" alt="Photo of Project Two" loading="lazy">
+            <div class="project-body">
+              <h3>Project Two</h3>
+              <p>What you built, your role, and the outcome.</p>
+              <ul class="tags">
+                <li>Arduino</li><li>C++</li><li>PCB Design</li>
+              </ul>
+              <a href="projects/project-template.html" class="link">Read case study →</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <img src="assets/images/project3.jpg" alt="Photo of Project Three" loading="lazy">
+            <div class="project-body">
+              <h3>Project Three</h3>
+              <p>What you built, your role, and the outcome.</p>
+              <ul class="tags">
+                <li>MATLAB</li><li>Python</li><li>Testing</li>
+              </ul>
+              <a href="projects/project-template.html" class="link">Read case study →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Tools</h2>
+        <div class="skills-grid">
+          <div>
+            <h3>Design</h3>
+            <p>SolidWorks · Fusion 360 · GD&amp;T · Rapid Prototyping</p>
+          </div>
+          <div>
+            <h3>Analysis</h3>
+            <p>ANSYS · MATLAB · Hand Calcs · DOE</p>
+          </div>
+          <div>
+            <h3>Programming</h3>
+            <p>Python · C/C++ · Arduino · Git</p>
+          </div>
+          <div>
+            <h3>Fabrication</h3>
+            <p>CNC · 3D Printing · Soldering · Machining</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container about">
+        <img src="assets/images/headshot.jpg" alt="Your Name" class="headshot">
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>A short bio: school and degree, what drew you to engineering, the kind of
+             problems you enjoy, and what you're looking for next.</p>
+          <p>Outside of work: a sentence about hobbies or teams that makes you memorable.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section section-alt">
+      <div class="container center">
+        <h2 class="section-title">Let's Talk</h2>
+        <p class="lead">Open to internships and full-time roles. The fastest way to reach me is email.</p>
+        <a href="mailto:you@example.com" class="btn">you@example.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Your Name</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project One | Your Name</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- This file lives in /projects, so paths go up one folder with ../ -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">YN<span>.</span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case-study">
+    <a href="../index.html#projects" class="back">← All projects</a>
+
+    <h1>Project One</h1>
+    <p class="lead">One-sentence summary of what this project is and the headline result.</p>
+
+    <div class="meta">
+      <div><strong>Role</strong><span>Lead mechanical designer</span></div>
+      <div><strong>Timeline</strong><span>Jan – May 2026</span></div>
+      <div><strong>Team</strong><span>4 engineers</span></div>
+      <div><strong>Tools</strong><span>SolidWorks, ANSYS, MATLAB</span></div>
+    </div>
+
+    <img src="../assets/images/project1.jpg" alt="Final prototype of Project One">
+
+    <h2>The Problem</h2>
+    <p>What needed solving, who it was for, and the constraints (budget, weight, time, specs).</p>
+
+    <h2>My Role</h2>
+    <p>Exactly what you personally owned and decided. Be specific on team projects.</p>
+
+    <h2>Process</h2>
+    <p>Walk through concept sketches, analysis, prototypes, and testing.
+       Show iterations and what you learned from failures.</p>
+    <figure>
+      <img src="../assets/images/project1-cad.jpg" alt="CAD model of the assembly">
+      <figcaption>Figure 1: Explain what this image shows.</figcaption>
+    </figure>
+
+    <h2>Results</h2>
+    <ul>
+      <li>Quantified outcome #1 (e.g., reduced weight by 22%)</li>
+      <li>Quantified outcome #2 (e.g., passed 500-cycle fatigue test)</li>
+      <li>Award, adoption, or next step</li>
+    </ul>
+
+    <h2>What I'd Do Differently</h2>
+    <p>A short, honest reflection. Interviewers love this section.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Your Name</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
