@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4-Bar Linkage | Michelle Yang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- This file lives in /projects, so paths go up one folder with ../ -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Michelle Yang<span></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case-study">
+    <a href="../index.html#projects" class="back">← Back to Portfolio</a>
+
+    <h1>4-Bar Linkage Project</h1>
+
+    <ul class="skill-tags" aria-label="Skills used"><li>SOLIDWORKS</li></ul>
+    
+    <p class="lead">This project focuses on studying and analysing the motion of a contrained mechanical 4-bar linkage, with two 
+      grounded pivots connected by three bar links.</p>
+
+    <img src="../assets/images/4 bar linkage project.png" alt="CAD Assembly of 4-Bar Linkage">
+    <figcaption>Figure 1: CAD Assembly of 4-Bar Linkage</figcaption>
+
+    <h2>Design &amp; Fabrication</h2>
+    <p>For this design, I modeled and assembled the linkages in SOLIDWORKS assembly, and constrained the pivot locations and joints to line up.</p>
+
+    <h2>Results</h2>
+    <ul>
+      <li>See CSV graphs below</li>
+    </ul>
+ 
+    <h2>Video</h2>
+    <figure>
+      <video autoplay muted loop playsinline preload="metadata"
+          poster="../assets/images/4 bar linkage project.png">
+        <source src="../assets/videos/ME360 4 Bar Linkage.mp4" type="video/mp4">
+      </video>
+      <figcaption>Figure 2: 4-Bar Linkage Motion Study with paths traced for 1/4, 1/2, and 3/4 along the extension bar.</figcaption>
+    </figure>
+    <h2>Downloads</h2>
+    <p>Download SOLIDWORKS Assembly and Trace Path CSV Files below.</p>
+    <div class="downloads">
+      <a href="../assets/downloads/ME360 4 Bar Linkage Assembly.zip" class="btn" download>
+        ⬇ SolidWorks Assembly (.zip)
+      </a>
+      <a href="../assets/downloads/ME360 4 Bar Linkage Trace Paths.zip" class="btn btn-outline" download>
+        ⬇ Trace Paths CSV
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Michelle Yang</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

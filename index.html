@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Your Name | Engineering Portfolio</title>
-  <meta name="description" content="Engineering portfolio of Your Name: projects, experience, and contact.">
+  <title>Michelle Yang | Engineering Portfolio</title>
+  <meta name="description" content="Engineering portfolio of Michelle Yang: projects, experience, and contact.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -15,14 +15,15 @@
   <!-- ===== NAVIGATION ===== -->
   <header class="nav">
     <div class="container nav-inner">
-      <a href="#top" class="logo">YN<span>.</span></a>
+      <a href="#top" class="logo">Michelle Yang</a>
       <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
       <nav class="nav-links">
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
         <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
         <a href="#contact">Contact</a>
-        <a href="assets/resume.pdf" class="btn btn-small" target="_blank">Resume</a>
+        <a href="assets/resume2026.pdf" class="btn btn-small" target="_blank">Resume</a>
       </nav>
     </div>
   </header>
@@ -32,11 +33,13 @@
     <!-- ===== HERO ===== -->
     <section class="hero">
       <div class="container">
-        <p class="eyebrow">// Mechanical Engineer</p>
-        <h1>Hi, I'm <span class="accent">Your Name</span>.<br>I design and build things that work.</h1>
+        <p class="eyebrow">// Welcome to my portfolio</p>
+        <h1>Hi, I'm <span class="accent">Michelle Yang</h1>
+        <h2>Mechanical Engineering Student</h2>
+        <h3>Minors in Material Science Engineering & Chemistry</span><br>Concentrations in Manufacturing & Nanotechnology</span>
+          <br>Boston University · Class of 2028</h3>
         <p class="lead">
-          One or two sentences about what you focus on. For example: thermal systems,
-          embedded hardware, and turning prototypes into reliable products.
+
         </p>
         <div class="hero-actions">
           <a href="#projects" class="btn">See my work</a>
@@ -44,6 +47,39 @@
         </div>
       </div>
     </section>
+   
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <div class="container about">
+        <div class="polaroid-wrap">
+          <div class="polaroid-stack" tabindex="0" role="group"
+              aria-label="Photos of me. Swipe, click, or use the arrow keys for the next photo.">
+            <figure class="polaroid">
+              <img src="assets/images/headshot.jpg" alt="Michelle Yang" draggable="false"
+                  style="object-position: 30% 10%;">
+              <figcaption></figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img src="assets/images/about1.jpg" alt="image 1" draggable="false"
+                  style="object-position: 30% 120%; transform: scale(1.5); transform-origin: 50% 30%;">
+              <figcaption></figcaption>
+            </figure>
+            <figure class="polaroid">
+              <img src="assets/images/about3.jpg" alt="Describe the photo" draggable="false">
+              <figcaption>Caption here</figcaption>
+            </figure>
+          </div>
+          <p class="polaroid-hint">Swipe through the photos!</p>
+        </div>
+        <div>
+          <h2 class="section-title">About Me</h2>
+          <p>I'm a junior at Boston University studying Mechanical Engineering with minors in material science engineering and chemistry, 
+            and a concentration in manufacturing and nanotechnology.
+          </p>
+          <p>Outside of engineering, I enjoy cafe hopping, photography, reading, bouldering, exploring new cities, and baking.</p>
+        </div>
+      </div>
+    </section> 
 
     <!-- ===== PROJECTS ===== -->
     <section id="projects" class="section">
@@ -53,45 +89,126 @@
 
           <!-- Copy this <article> block for each project -->
           <article class="project-card">
-            <img src="assets/images/project1.jpg" alt="Photo of Project One" loading="lazy">
+            <img src="assets/images/car project.jpg" alt="Photo of Motor Speed Control Car" loading="lazy">
             <div class="project-body">
-              <h3>Project One</h3>
-              <p>Short summary of the problem and your result, with a number if possible
-                 (e.g., "cut part weight 22%").</p>
+              <h3>Motor Speed Control Car</h3>
+              <p>Motor controlled car that travels out and back 10 feet without toppling a 1-foot bar</p>
               <ul class="tags">
-                <li>SolidWorks</li><li>FEA</li><li>3D Printing</li>
+                <li>SOLIDWORKS</li><li>3D Printing</li><li>Arduino</li>
               </ul>
-              <a href="projects/project-template.html" class="link">Read case study →</a>
+              <a href="projects/car-project.html" class="link">Learn more →</a>
             </div>
           </article>
 
           <article class="project-card">
-            <img src="assets/images/project2.jpg" alt="Photo of Project Two" loading="lazy">
+            <img src="assets/images/project2.jpg" alt="Photo of 2.5 DOF Project" loading="lazy">
             <div class="project-body">
-              <h3>Project Two</h3>
-              <p>What you built, your role, and the outcome.</p>
+              <h3>2.5 DOF Project</h3>
+              <p>A tripod with adjustable rotation and height</p>
               <ul class="tags">
-                <li>Arduino</li><li>C++</li><li>PCB Design</li>
+                <li>SOLIDWORKS</li><li>3D Printing</li><li>Arduino</li>
               </ul>
-              <a href="projects/project-template.html" class="link">Read case study →</a>
+              <a href="projects/2.5-dof-project.html" class="link">Learn more →</a>
             </div>
           </article>
 
           <article class="project-card">
-            <img src="assets/images/project3.jpg" alt="Photo of Project Three" loading="lazy">
+            <img src="assets/images/4 bar linkage project.png " alt="4 bar linkage project" loading="lazy">
             <div class="project-body">
-              <h3>Project Three</h3>
+              <h3>4-Bar Linkage</h3>
               <p>What you built, your role, and the outcome.</p>
               <ul class="tags">
-                <li>MATLAB</li><li>Python</li><li>Testing</li>
+                <li>SOLIDWORKS</li>
               </ul>
-              <a href="projects/project-template.html" class="link">Read case study →</a>
+              <a href="projects/4-bar-linkage-project.html" class="link">Learn more →</a>
             </div>
           </article>
-
         </div>
+
+      <h3 class="subsection-title">More Projects</h3>
+      <div class="mini-grid">
+        <!-- Copy this block for each extra project -->
+        <article class="mini-card">
+          <h4>Keyroute</h4>
+          <p>STEM Connect Hackathon (SASEHack) 2025 Hackathon Winner.</p>
+          <ul class="tags">
+            <li>Python</li><li>Arduino</li><li>SOLIDWORKS</li><li>3D Printing</li>
+          </ul>
+          <a href="https://github.com/yourusername/repo-name" target="_blank" rel="noopener" class="link">Learn more →</a>
+        </article>
+
+        <article class="mini-card">
+          <h4>Automated Jewelery Box Assembly</h4>
+          <p>Automated jewelery box manufacturing and assembly using universal robots and CNC Mill.</p>
+          <ul class="tags">
+            <li>PLC</li><li>Fusion 360</li><li>SOLIDWORKS</li><li>Universal Robot</li><li>CNC Mill</li>
+          </ul>
+          <a href="projects/another-project.html" class="link">Read more →</a>
+        </article>
+
+        <article class="mini-card">
+          <h4>Gearbox</h4>
+          <p>One sentence on what it is and the result.</p>
+          <ul class="tags">
+            <li>SOLIDWORKS</li><li>Fusion 360</li><li>CNC Mill</li><li>CNC Lathe</li>
+          </ul>
+          <a href="projects/another-project.html" class="link">Read more →</a>
+        </article>
       </div>
     </section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section id="experience" class="section">
+  <div class="container">
+    <h2 class="section-title">Experience</h2>
+    <p>
+
+    </p>
+
+    <div class="exp-list">
+
+      <!-- Copy this <details> block for each experience -->
+      <details class="exp-item" name="experience">
+        <summary>
+          <span class="exp-title">
+            <strong>Test Engineering Intern</strong>
+            <span class="exp-company">General Dynamics Mission Systems</span>
+          </span>
+          <span class="exp-date">Jun 2026 – Aug 2026</span>
+        </summary>
+        <div class="exp-body">
+          <p>One or two sentences on what the role was and what your team did.</p>
+          <ul>
+            <li>Designed X using SolidWorks, reducing Y by 20%.</li>
+            <li>Ran tests on Z and wrote the report that led to a design change.</li>
+            <li>Presented results to a team of N engineers.</li>
+          </ul>
+          <ul class="tags">
+            <li>SolidWorks</li><li>GD&amp;T</li><li>Testing</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="exp-item" name="experience">
+        <summary>
+          <span class="exp-title">
+            <strong>Lab Advisor</strong>
+            <span class="exp-company">Boston University Binoy K. Singh Imagineering Laboratory</span>
+          </span>
+          <span class="exp-date">Jun 2025 – Present</span>
+        </summary>
+        <div class="exp-body">
+          <p>What the team does and your part in it.</p>
+          <ul>
+            <li>Specific accomplishment with a number if possible.</li>
+            <li>Another accomplishment.</li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
 
     <!-- ===== SKILLS ===== -->
     <section id="skills" class="section section-alt">
@@ -118,27 +235,14 @@
       </div>
     </section>
 
-    <!-- ===== ABOUT ===== -->
-    <section id="about" class="section">
-      <div class="container about">
-        <img src="assets/images/headshot.jpg" alt="Your Name" class="headshot">
-        <div>
-          <h2 class="section-title">About Me</h2>
-          <p>A short bio: school and degree, what drew you to engineering, the kind of
-             problems you enjoy, and what you're looking for next.</p>
-          <p>Outside of work: a sentence about hobbies or teams that makes you memorable.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- ===== CONTACT ===== -->
     <section id="contact" class="section section-alt">
       <div class="container center">
         <h2 class="section-title">Let's Talk</h2>
-        <p class="lead">Open to internships and full-time roles. The fastest way to reach me is email.</p>
-        <a href="mailto:you@example.com" class="btn">you@example.com</a>
+        <p class="lead">Open to internships and co-ops. Reach me via email!</p>
+        <a href="mailto:mxy.yang24@gmail.com" class="btn">mxy.yang24@gmail.com</a>
         <div class="socials">
-          <a href="https://www.linkedin.com/in/yourname" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/mxyyang" target="_blank" rel="noopener">LinkedIn</a>
           <a href="https://github.com/yourusername" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
@@ -147,7 +251,7 @@
   </main>
 
   <footer class="footer">
-    <div class="container">© <span id="year"></span> Your Name</div>
+    <div class="container">© <span id="year"></span> Michelle Yang</div>
   </footer>
 
   <script src="script.js"></script>

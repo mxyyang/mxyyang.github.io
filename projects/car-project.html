@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motor Speed Control Car | Michelle Yang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- This file lives in /projects, so paths go up one folder with ../ -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Michelle Yang<span></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case-study">
+    <a href="../index.html#projects" class="back">← Back to Portfolio</a>
+
+    <h1>Motor Speed Control Car</h1>
+    <p class="lead">The goal of the project was to move a one foot vertical bar out and back 10 feet on a motor controlled car without tipping, 
+      minimizing travel time while keeping the bar stable.</p>
+
+    <img src="../assets/images/car project.jpg" alt="Final prototype of Project One">
+    <figcaption>Figure 1: Motor Controlled Car</figcaption>
+
+    <h2>Design &amp; Fabrication</h2>
+    <p>For ME 360 (Electromechanical Design), we started by deriving the theoretical maximum horizontal acceleration an unsupported 1-foot 8020 aluminum bar can sustain before tipping, since the bar rests only on its bottom face with no glue, fasteners, or side supports. We then built a SolidWorks multibody motion assembly (Figure 2) using tangent, gear, and rack-and-pinion mates instead of contact forces to avoid numerical instability, determine the optimal out-and-back velocity profile, and size the wheels to 60 mm for a 240 RPM motor limit.</p>
+    <p>For the physical prototype (Figure 1), we built a laser-cut platform mounted on four 3D-printed spoked wheels, with a belt-driven rear axle powered by a 12V gear motor and controlled by an Arduino UNO and motor power amplifier board.</p>
+    
+    <h2>Testing &amp; Troubleshooting</h2>
+    <p>In simulation, we validated the SolidWorks Motion model against the analytical tipping acceleration by monitoring vertical forces at the front and back of the bar to ensure it never lifted or toppled during acceleration and deceleration. On the physical cart, we programmed a closed-loop proportional speed control algorithm on the Arduino UNO to track the derived velocity profile and keep the travel distance easily adjustable on the fly for 5–10 ft runs.</p>
+    <p>During physical testing (Figure 3), we ran the 10 ft out-and-back trial to verify smooth acceleration, direction reversal, and settling at rest without toppling the bar.</p>
+
+    <figure>
+      <img src="../assets/images/car project assembly.png" alt="CAD model of the assembly">
+      <figcaption>Figure 2: CAD assembly of the car.</figcaption>
+    </figure>
+
+    <h2>Results</h2>
+    <p>For 60 mm wheels with 240 RPM wheel speed limit, the ideal round trip is estimated at ~9.95 s.
+        For unrestricted wheel speed, the ideal round trip is estimated at ~7.76 s.</p>
+
+    <h3>Wheel Kinematics</h3>
+    <p>To translate the cart's straight-line trajectory into axle targets without tire slip, the 60 mm wheel diameter (0.030 m radius) scales the 0.81 m/s² acceleration limit and 10 ft (3.048 m) one-way span using standard rolling relationships (<em>v = rω</em>, <em>a = rα</em>, and <em>s = rθ</em>). Because the cart stops and reverses at the turnaround point, the total rotational magnitude doubles over a round trip while the net signed wheel angle returns to zero.</p>
+
+    <div class="calc-table-wrap">
+      <table class="calc-table">
+        <thead>
+          <tr>
+            <th>Quantity</th>
+            <th>Calculation</th>
+            <th>Result</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Wheel radius</td>
+            <td>r = D / 2 = 0.060 / 2</td>
+            <td>0.030 m</td>
+          </tr>
+          <tr>
+            <td>Angular acceleration</td>
+            <td>α = a / r = 0.81 / 0.030</td>
+            <td>27.0 rad/s²</td>
+          </tr>
+          <tr>
+            <td>Angular acceleration in rpm/s</td>
+            <td>27.0 × 60 / (2π)</td>
+            <td>257.8 rpm/s</td>
+          </tr>
+          <tr>
+            <td>Rotation per 10 ft leg</td>
+            <td>θ = L / r = 3.048 / 0.030</td>
+            <td>101.6 rad</td>
+          </tr>
+          <tr>
+            <td>Revolutions per leg</td>
+            <td>N = θ / (2π)</td>
+            <td>16.17 rev</td>
+          </tr>
+          <tr>
+            <td>Total rolling distance</td>
+            <td>2L = 2 × 3.048</td>
+            <td>6.096 m</td>
+          </tr>
+          <tr>
+            <td>Total revolutions traveled</td>
+            <td>2N (outward + return)</td>
+            <td>32.34 rev</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Speed-Limited Round Trip (240 RPM)</h3>
+    <p>Under a 240 rpm motor cap—treating the drive as a direct 1:1 ratio to the wheels—the cart tops out at 0.754 m/s. Since it reaches that ceiling well before halfway across the 10 ft track, the quickest cycle follows a trapezoidal profile: ramp up at 0.81 m/s² (27.0 rad/s²), hold cruise speed through the middle, brake symmetrically to a stop, and mirror the motion back. Any belt or pulley reduction between the motor and rear axle scales the effective wheel speed accordingly.</p>
+
+    <div class="calc-box">
+      <div>ω<sub>max</sub> = 240 × 2π / 60 = <strong>25.13 rad/s</strong></div>
+      <div>v<sub>max</sub> = rω<sub>max</sub> = 0.030 × 25.13 = <strong>0.754 m/s</strong></div>
+      <div>t<sub>accel</sub> = v<sub>max</sub> / a = 0.754 / 0.81 = <strong>0.931 s</strong></div>
+      <div>s<sub>accel</sub> = v<sub>max</sub>² / (2a) = <strong>0.351 m</strong></div>
+      <div>t<sub>cruise</sub> = (L − 2s<sub>accel</sub>) / v<sub>max</sub> = <strong>3.112 s</strong></div>
+      <div>t<sub>leg</sub> = 2t<sub>accel</sub> + t<sub>cruise</sub> = <strong>4.973 s</strong></div>
+      <div>t<sub>round trip</sub> = 2t<sub>leg</sub> = <strong>9.95 s</strong></div>
+    </div>
+
+    <h3>Unrestricted Speed Bound</h3>
+    <p>Without a motor rpm ceiling, the theoretical minimum time comes from a triangular velocity profile—accelerating at 0.81 m/s² to the midpoint of each leg and braking immediately over the second half:</p>
+
+    <div class="calc-box">
+      <div>t<sub>leg</sub> = 2√(L / a) = 2√(3.048 / 0.81) = <strong>3.880 s</strong></div>
+      <div>t<sub>round trip</sub> = 4√(L / a) = <strong>7.76 s</strong></div>
+      <div>v<sub>peak</sub> = √(aL) = <strong>1.571 m/s</strong></div>
+      <div>ω<sub>peak</sub> = v<sub>peak</sub> / r = 52.38 rad/s ≈ <strong>500 rpm</strong></div>
+    </div>
+
+    <p>Reaching that 1.571 m/s peak on 60 mm wheels would demand around 500 rpm, more than twice the 240 rpm limit. At 240 rpm (1:1 ratio), matching the triangular bound purely from kinematics requires wheels at least D = 2v<sub>peak</sub> / ω<sub>max</sub> ≈ <strong>125 mm</strong> in diameter, before checking motor torque and tire traction.</p>
+
+    <div class="calc-note">
+      <strong>Model assumptions:</strong> Both estimates are idealized kinematic bounds assuming constant 0.81 m/s² acceleration and braking within the bar's tipping threshold, zero tire slip, instantaneous transitions between ramp and cruise segments, adequate drive torque, and no pause at turnaround.
+    </div>
+
+    <figure>
+      <video controls preload="metadata" playsinline
+            poster="../assets/images/CarInRealLife.png">
+        <source src="../assets/videos/Car10ftTrial.mp4" type="video/mp4">
+        Your browser doesn't support video playback.
+      </video>
+      <figcaption>Figure 3: Motor controlled car travelling out and back 10 feet without toppling a 1 foot rod.</figcaption>
+    </figure>
+
+    <h2>Next Steps</h2>
+    <p>Next steps include comparing the measured physical round-trip time against the simulated ~9.95 s baseline, further tuning the proportional controller gains and wheel traction to minimize settling time, and documenting the final competition run.</p>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Michelle Yang</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
