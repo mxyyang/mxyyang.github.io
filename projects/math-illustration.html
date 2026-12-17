@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Illustration | Michelle Yang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- This file lives in /projects, so paths go up one folder with ../ -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Michelle Yang<span></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case-study">
+    <a href="../index.html#projects" class="back">← Back to Portfolio</a>
+
+    <h1>Math Illustration</h1>
+    <ul class="skill-tags" aria-label="Skills used">
+      <li>ME360</li>
+      <li>Math</li>
+      <li>Illustration</li>
+    </ul>
+
+    <p class="lead">[Add a short one- or two-sentence summary describing the mathematical concept behind this illustration and what it demonstrates.]</p>
+
+    <!-- Replace this placeholder note with your <figure> once your image is in assets/images/ -->
+    <div class="calc-note">
+      <strong>Figure 1 placeholder:</strong> Save your illustration image in <code>assets/images/</code> and uncomment the <code>&lt;figure&gt;</code> block below.
+    </div>
+    <!--
+    <figure>
+      <img src="../assets/images/math-illustration.png" alt="Math illustration visualization">
+      <figcaption>Figure 1: [Describe what the illustration shows.]</figcaption>
+    </figure>
+    -->
+
+    <h2>Concept &amp; Mathematical Background</h2>
+    <p>[Explain the mathematical idea, curve, theorem, or geometry being illustrated and why you chose to visualize it this way.]</p>
+
+    <!-- Optional equation / parameter summary block -->
+    <div class="calc-box">
+      <div><strong>Equation / Model:</strong> [e.g., parametric equations, recurrence relation, or key constraints]</div>
+      <div><strong>Parameters:</strong> [e.g., domain, step size, or dimensional values]</div>
+    </div>
+
+    <h2>Process &amp; Implementation</h2>
+    <ul>
+      <li><strong>Setup &amp; Formulation:</strong> [Describe how you set up the math, coordinates, or constraints.]</li>
+      <li><strong>Tools &amp; Workflow:</strong> [List the software, code, or fabrication tools used to generate or build the illustration.]</li>
+      <li><strong>Design Choices:</strong> [Note any layout, color, annotation, or scaling decisions made for clarity.]</li>
+    </ul>
+
+    <h2>Key Takeaways</h2>
+    <p>[Summarize what worked well, what the visual reveals about the underlying math, or any future iterations you plan to make.]</p>
+
+    <!-- Uncomment if you add downloadable files (code, PDF, CAD, SVG) to assets/downloads/
+    <h2>Downloads</h2>
+    <p>Download the project files below.</p>
+    <div class="downloads">
+      <a href="../assets/downloads/math-illustration.zip" class="btn" download>
+        ⬇ Project Files (.zip)
+      </a>
+    </div>
+    -->
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Michelle Yang</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
