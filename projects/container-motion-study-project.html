@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Container Motion Study Project | Michelle Yang</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <!-- This file lives in /projects, so paths go up one folder with ../ -->
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="../index.html" class="logo">Michelle Yang<span></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container case-study">
+    <a href="../index.html#projects" class="back">← Back to Portfolio</a>
+
+    <h1>Container Motion Study Project</h1>
+    <ul class="skill-tags" aria-label="Skills used">
+      <li>ME360</li>
+      <li>SOLIDWORKS</li>
+    </ul>
+
+    <p class="lead">The goal of the project is to ensure that a door can go through a full range of motion without colliding with a container.</p>
+
+    <figure>
+      <img src="../assets/images/closed container.png" alt="SOLIDWORKS assembly of the container with the door in the closed position">
+      <figcaption>Figure 1: SOLIDWORKS assembly of the container and linkage mechanism in the closed position.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="../assets/images/open container.png" alt="SOLIDWORKS assembly of the container with the door in the open position">
+      <figcaption>Figure 2: SOLIDWORKS assembly showing the door swung open cleanly onto the top of the container without collision.</figcaption>
+    </figure>
+
+    <h2>Design &amp; Assembly</h2>
+    <p>The container, door, and linkage arms are modeled and assembled in SOLIDWORKS. Before building the 3D CAD assembly, the linkage geometry was synthesized using 2D kinematic diagrams to place the ground pivots and size the linkage arms so the door clears the container edge throughout its entire travel from closed to open.</p>
+
+    <figure>
+      <img src="../assets/images/Box_Lid.png" alt="Kinematic synthesis diagram showing the container profile and door positions from closed to open">
+      <figcaption>Figure 3: Kinematic synthesis layout mapping the door in closed (AB), intermediate (A'B'), and open (A"B") positions relative to the container.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="../assets/images/Bisector_Practice.png" alt="Perpendicular bisector construction diagram for linkage pivot synthesis">
+      <figcaption>Figure 4: Perpendicular bisector geometric construction used to locate pivot points and linkage lengths.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="../assets/images/4_bar_arm.png" alt="Linkage arm geometry diagram showing arm lengths and pivot coordinates">
+      <figcaption>Figure 5: Linkage arm geometry diagram defining pivot coordinates and arm lengths across positions.</figcaption>
+    </figure>
+
+    <h2>Motion Study Video</h2>
+    <figure>
+      <video autoplay muted loop playsinline controls preload="metadata"
+          poster="../assets/images/closed container.png">
+        <source src="../assets/videos/ContainerDoor (1).mp4" type="video/mp4">
+        Your browser doesn't support video playback.
+      </video>
+      <figcaption>Figure 6: SOLIDWORKS motion study verifying collision-free door travel from closed to open.</figcaption>
+    </figure>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Michelle Yang</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>
